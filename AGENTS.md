@@ -31,8 +31,7 @@ use the editor.
 
 ## Portfolio architecture
 - Keep the portfolio as one index route with section anchors because the brief explicitly requires a single scrolling website.
-- Keep portfolio content data and motion/contact controls in focused browser-safe modules; respect reduced motion.
-- Contact is direct links (mailto, WhatsApp, LinkedIn, GitHub, copy email) with no form, because the owner chose no-form contact.
-- Motion is restrained: one CSS fade-and-rise per section (~400ms ease-out, once) and hover changes under 200ms, no GSAP/framer-motion, all disabled for reduced motion; keeps the site minimal and fast.
-- Two font families only (Instrument Serif display, Inter Tight body); skills render as react-icons tiles.
+- Keep portfolio content data and motion/contact controls in focused browser-safe modules; initialize GSAP only after hydration and respect reduced motion.
+- Contact submissions use a schema-validated Formspree endpoint when supplied; without a configured endpoint show an honest email fallback, never a false success.
 - Use CSS semantic theme tokens and portfolio Button variants for all portfolio presentation and controls.
+- Skills render as react-icons logo tiles grouped by category; owner kept them when reverting the minimal redesign.
