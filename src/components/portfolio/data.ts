@@ -38,12 +38,3 @@ export const experience = [
   { date: "May 2025 — Jun 2025", role: "Internship Trainee", organization: "Tube Investments of India Limited · Tiruttani, Tamil Nadu · On-site", bullets: ["Analyzed SCADA systems and industrial sensor data.", "Studied PLC concepts, industrial sensors, and manufacturing process workflows."] },
   { date: "Jul 2024 — Apr 2025", role: "Campus Ambassador", organization: "E-Cell, IIT Bombay · Remote", bullets: ["Promoted entrepreneurship and student engagement initiatives."] },
 ];
-export const skills = [
-  ["Languages", "Java · SQL"],
-  ["Backend", "Spring Boot · Spring Data JPA · REST APIs · MySQL"],
-  ["Cloud and DevOps", "AWS EC2 · S3 · IAM · VPC · RDS · Lambda · GitHub Actions · CI/CD"],
-  ["Frontend and design", "HTML · CSS · JavaScript · Responsive design · UI layout"],
-  ["Core", "Data Structures and Algorithms · Object-Oriented Programming · Computer Networking"],
-  ["AI", "Retrieval-Augmented Generation · LangChain · Gemini · ChromaDB · Prompt engineering"],
-  ["Developer tools", "Git · GitHub · Postman · IntelliJ IDEA · VS Code"],
-] as const;
