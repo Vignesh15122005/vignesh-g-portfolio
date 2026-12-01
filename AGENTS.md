@@ -28,3 +28,9 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Portfolio architecture
+- Keep the portfolio as one index route with section anchors because the brief explicitly requires a single scrolling website.
+- Keep portfolio content data and motion/contact controls in focused browser-safe modules; initialize GSAP only after hydration and respect reduced motion.
+- Contact submissions use a schema-validated Formspree endpoint when supplied; without a configured endpoint show an honest email fallback, never a false success.
+- Use CSS semantic theme tokens and portfolio Button variants for all portfolio presentation and controls.
