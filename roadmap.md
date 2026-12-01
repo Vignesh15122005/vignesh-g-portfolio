@@ -7,4 +7,4 @@
 - [x] Replace portrait spaces with the uploaded photo.
 - [x] Add Restaurant Website live site link.
 - [ ] Swap placeholder project images and add live demo links — waiting for user's screenshots and URLs.
-- [ ] Add ChipComm repository or live link — waiting for user's URL.
+- [x] Add ChipComm live link and real screenshot.
